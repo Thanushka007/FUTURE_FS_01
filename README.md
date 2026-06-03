@@ -1,7 +1,8 @@
 # Potala Thanushka — Premium Personal Portfolio
 
 A luxury editorial personal portfolio website for Potala Thanushka, an Artificial Intelligence & Data Science student based in Visakhapatnam, India.
-
+## live demo
+https://thanushka-portfolio.netlify.app/
 ## Tech Stack
 
 - Pure HTML5, CSS3, and vanilla JavaScript — single self-contained `index.html`
